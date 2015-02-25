@@ -137,3 +137,8 @@ $attrs->setAlignment(CellAttribute::ALIGN_RIGHT);
 $attrs->setAlignment(CellAttribute::ALIGN_CENTER);
 ```
 
+Or set the text overflow behaviour:
+
+```php
+$attrs->setTextOverflow(CellAttribute::ELLIPSIS);
+```
