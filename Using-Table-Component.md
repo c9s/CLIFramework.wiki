@@ -78,3 +78,23 @@ And which outputs:
 |                    |                                                 | costly advertising or aggressive messaging.        |      |
 +--------------------+-------------------------------------------------+----------------------------------------------------+------+
 ```
+
+Adding New Rows
+---------------
+As you've already seen above, you can add new rows by the `addRow` method:
+
+```php
+$table->addRow([ 'Column 1', 'Column 2', 'Column 3'  ]);
+```
+
+To combine multiple-line into one single column, you can add a newline character between the lines or use an array to separate:
+
+```php
+$table->addRow([ 'Column 1', 'Column 2', ['Column 3', 'Extra Line']  ]);
+```
+
+Note that `addRow` method can take an array of string or a `CLIFramework\Component\Table\RowSeparator` object. You can generate a row separator by the following statement:
+
+```php
+$table->addRow(new RowSeparator);
+```
