@@ -79,6 +79,21 @@ And which outputs:
 +--------------------+-------------------------------------------------+----------------------------------------------------+------+
 ```
 
+Setting Up Style
+----------------
+There are 3 built-in table styles which you can directly use:
+
+  - TableStyle
+  - BorderlessTableStyle
+  - CompactTableStyle
+  - MarkdownTableStyle
+
+To use an existing style, you can simply do:
+
+```php
+$table->setStyle(new TableStyle);
+```
+
 Adding New Rows
 ---------------
 As you've already seen above, you can add new rows by the `addRow` method:
