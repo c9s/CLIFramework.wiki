@@ -130,3 +130,10 @@ $table->addRow([
    ['Column 3', 'Extra Line']  ]);
 ```
 
+You can also use the cell attribute object to specify the alignment of a cell:
+
+```php
+$attrs->setAlignment(CellAttribute::ALIGN_RIGHT);
+$attrs->setAlignment(CellAttribute::ALIGN_CENTER);
+```
+
