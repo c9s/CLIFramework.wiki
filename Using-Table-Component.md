@@ -113,3 +113,20 @@ Note that `addRow` method can take an array of string or a `CLIFramework\Compone
 ```php
 $table->addRow(new RowSeparator);
 ```
+
+Customizing Cell
+----------------
+You might want to customize specific cell in some cases. To customize a specific cell, you can use `CellAttribute` object to annotate the styles of a cell:
+
+```php
+$attrs = new CellAttribute;
+$attrs->setBackgroundColor('blue');
+$attrs->setForegroundColor('red');
+
+// Put the attribute object inside an array of cell strings
+$table->addRow([
+   [$attrs, 'Column 1'],
+   'Column 2',
+   ['Column 3', 'Extra Line']  ]);
+```
+
