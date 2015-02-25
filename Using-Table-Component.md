@@ -141,4 +141,6 @@ Or set the text overflow behaviour:
 
 ```php
 $attrs->setTextOverflow(CellAttribute::ELLIPSIS);
+$attrs->setTextOverflow(CellAttribute::WRAP);
+$attrs->setTextOverflow(CellAttribute::CLIP);
 ```
