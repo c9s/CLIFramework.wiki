@@ -5,6 +5,7 @@ Command autoloading let you not to write command registration code. It scans the
 To enable command autoloading, simply add a property `protected $commandAutoloadEnabled;` in your CLIFramework\Application class:
 
 ```php
+
 namespace MyApp;
 use CLIFramework\Application;
 class Console extends Application {
@@ -14,7 +15,7 @@ class Console extends Application {
 
 There are two methods you can change the property, they are:
 
-``php
+```php
 $app->enableCommandAutoload();
 $app->disableCommandAutoload();
 ```
