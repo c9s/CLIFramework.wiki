@@ -73,4 +73,39 @@ Options can also help the completion generator work. here is an example of using
 
 For more detail, please see GetOptionKit (https://github.com/c9s/GetOptionKit)
 
+### Generating zsh completion script
+
+There is a hidden command named `zsh`, it used for generating zsh completion script, if you've checked out CLIFrameworks' code, you can run the demo app to see the output:
+
+```php
+php example/demo zsh
+```
+
+You shall see the last line of the output:
+
+```
+compdef _example_demo example/demo
+```
+
+It shows that the completion function will be bind to `example/demo`, which means you have to type `example/demo` as the actual command to use the completion.
+
+If you want the completion script to be bind to something else, for example, `demo`, you can do:
+
+```
+php example/demo zsh --bind demo > demo.zsh
+source demo.zsh
+```
+
+Then you can type `demo <TAB>` to see the completion script interacting with your PHP application.
+
+If you need the PHP program (usually phar file, like composer.phar) to be completed in any directory, you can setup the program name for the completion script.  (when the completion results are generated dynamically in the runtime, the completion script needs to call your program to generate the results). for example, here is the command that phpbrew generates its own completion script:
+
+```sh
+bin/phpbrew zsh --bind phpbrew --program phpbrew > completion/zsh/_phpbrew
+bin/phpbrew bash --bind phpbrew --program phpbrew > completion/bash/_phpbrew
+```
+
+
+
+
 
