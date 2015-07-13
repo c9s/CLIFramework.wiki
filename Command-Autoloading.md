@@ -13,6 +13,16 @@ class Console extends Application {
 }
 ```
 
+Then the init method from `CLIFramework\Application` will work for you, here is the init method in `CLIFramework\Application`:
+
+```php
+    public function init()
+    {
+        if ($this->isCommandAutoloadEnabled())
+            $this->autoloadCommands();
+    }
+```
+
 There are two methods you can change the property, they are:
 
 ```php
