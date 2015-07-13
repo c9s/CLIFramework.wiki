@@ -47,7 +47,20 @@ class InstallCommand extends Command
 
 In the above example, you shall find out that the value generator doesn't have to be written in ugly zsh, you can just write your favorite PHP code to generate completion results!
 
-When you set closure as the value generator to suggestions/validValues accessor, the closure will be executed every time when the completion function is invoked. The completion items will be retrieved from meta command in the runtime (see `CLIFramework\Command\MetaCommand`). If you want the suggestion values to be compiled statically, you can just pass plain array to suggestions/validValues accessor.
+When you set closure as the value generator to suggestions/validValues accessor, the closure will be executed every time when the completion function is invoked. The completion items will be retrieved from meta command in the runtime (see `CLIFramework\Command\MetaCommand`). If you want the suggestion values to be compiled statically, you can just pass plain array to suggestions/validValues accessor, for example:
+
+```php
+    public function arguments($args) {
+
+        $args->add('user')
+            ->desc('user name')
+            ->validValues(['c9s','bar','foo']);
+
+        $args->add('repo')
+            ->desc('repository')
+            ->validValues(['CLIFramework','GetOptionKit']);
+    }
+```
 
 ### Options
 
@@ -106,7 +119,6 @@ If you need the PHP program (usually phar files, like `composer.phar`, `phpunit.
 bin/phpbrew zsh --bind phpbrew --program phpbrew > completion/zsh/_phpbrew
 bin/phpbrew bash --bind phpbrew --program phpbrew > completion/bash/_phpbrew
 ```
-
 
 
 
