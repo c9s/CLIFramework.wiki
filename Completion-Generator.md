@@ -86,7 +86,7 @@ Options can also help the completion generator work. here is an example of using
 
 For more details, please see GetOptionKit (https://github.com/c9s/GetOptionKit)
 
-### Generating zsh completion script
+## Generating zsh completion script
 
 There is a hidden command named `zsh`, it's used for generating zsh completion script. if you've checked out CLIFrameworks' code, you can run the demo app to see the output:
 
