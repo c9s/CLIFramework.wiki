@@ -13,7 +13,7 @@ You need to define what argument does this command take, and what's the type of 
 
 Here is an example of Argument Info. (from phpbrew):
 
-```
+```php
 <?php
 namespace PhpBrew\Command;
 ...
@@ -45,6 +45,8 @@ class InstallCommand extends Command
 
 ```
 
-When you set closure to suggestions/validValues accessor, the closure will be executed every time completion function is invoked. The completion items will be retrieved from meta command (see `CLIFramework\Command\MetaCommand`). If you want the suggestion to be compiled statically, you can just pass plain array to suggestions/validValues accessor.
+In the above example, you shall find out that the value generator doesn't have to be written in ugly zsh, you can just write your favorite PHP code to generate completion results!
+
+When you set closure as the value generator to suggestions/validValues accessor, the closure will be executed every time completion function is invoked. The completion items will be retrieved from meta command (see `CLIFramework\Command\MetaCommand`). If you want the suggestion to be compiled statically, you can just pass plain array to suggestions/validValues accessor.
 
 ### Options
