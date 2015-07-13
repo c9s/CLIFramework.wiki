@@ -14,6 +14,8 @@ DaemonExtension helps you define a command that can be run as a background proce
 To use DaemonExtension, simply adds few lines to your init method:
 
 ```php
+use CLIFramework\Extension\DaemonExtension;
+
     public function init()
     {
         $this->addExtension(new DaemonExtension);
