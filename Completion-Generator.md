@@ -50,3 +50,27 @@ In the above example, you shall find out that the value generator doesn't have t
 When you set closure as the value generator to suggestions/validValues accessor, the closure will be executed every time completion function is invoked. The completion items will be retrieved from meta command (see `CLIFramework\Command\MetaCommand`). If you want the suggestion to be compiled statically, you can just pass plain array to suggestions/validValues accessor.
 
 ### Options
+
+Options can also help the completion generator work. here is an example of using it.  (CLIFramework uses GetOptionKit for command option parsing)
+
+```php
+    /**
+     * @param \GetOptionKit\OptionCollection $opts
+     */
+    public function options($opts)
+    {
+        $opts->add('build-dir:','Specify the build directory. '
+            . 'the distribution tarball will be extracted to the directory you specified '
+            . 'instead of $PHPBREW_ROOT/build/{name}.')
+            ->isa('dir')
+            ;
+        $opts->add('f|force', 'Force the installation (redownloads source).')
+            ->defaultValue(false)
+            ;
+
+    }
+```
+
+For more detail, please see GetOptionKit (https://github.com/c9s/GetOptionKit)
+
+
