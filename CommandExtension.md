@@ -29,3 +29,41 @@ class MyCommand extends Command
 
 }
 ```
+
+## Create your own CommandExtension
+
+Here is a minimum command extension example:
+
+```php
+<?php
+namespace CLIFramework\Extension;
+use CLIFramework\Extension\CommandExtension;
+
+class MyAppExtension extends CommandExtension
+{
+    public function isAvailable()
+    {
+        return true;
+    }
+
+    public function options($opts) {
+       $opts->add('verbose', '.....');
+    }
+
+    public function arguments($args) {
+       $args->add('user');
+    }
+
+    public function prepare() { $this->logger->info("extension preparing"); }
+
+    public function execute() {
+        $this->logger->info("extension executed"); 
+        $this->command;  // the binded command object
+    }
+
+    public function finish()
+    {
+        $this->logger->info('finishing...');
+    }
+}
+```
