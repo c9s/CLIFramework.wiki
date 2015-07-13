@@ -1,4 +1,4 @@
 Welcome to the CLIFramework wiki!
 
-* [[DaemonExtension]]
+* [[CommandExtension]]
 * [[Using Table Component]]
