@@ -1,0 +1,20 @@
+CLIFramework let you register your commands in the `init` method. However, if you have many commands, and some commands are from elsewhere, e.g. external packages. You might want to take a look at the command autoloading feature.
+
+Command autoloading let you not to write command registration code. It scans the files under a specific namespace directory and translate class names into command names automatically.
+
+To enable command autoloading, simply add a property `protected $commandAutoloadEnabled;` in your CLIFramework\Application class:
+
+```php
+namespace MyApp;
+use CLIFramework\Application;
+class Console extends Application {
+    protected $commandAutoloadEnabled = true;
+}
+```
+
+There are two methods you can change the property, they are:
+
+``php
+$app->enableCommandAutoload();
+$app->disableCommandAutoload();
+```
