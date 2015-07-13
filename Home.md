@@ -1,4 +1,4 @@
 Welcome to the CLIFramework wiki!
 
-* [[CommandExtension]]
+* [[Command Extension]]
 * [[Using Table Component]]
