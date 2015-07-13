@@ -15,9 +15,17 @@ To use DaemonExtension, simply adds few lines to your init method:
 
 ```php
 use CLIFramework\Extension\DaemonExtension;
+use CLIFramework\Command;
+
+class MyCommand extends Command 
+{
+
+    ...
 
     public function init()
     {
         $this->addExtension(new DaemonExtension);
     }
+
+}
 ```
