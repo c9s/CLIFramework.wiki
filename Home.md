@@ -1,6 +1,6 @@
 Welcome to the CLIFramework wiki!
 
-## Core
+### Core
 
 * [[Command Group]]
 * [[Command Autoloading]]
