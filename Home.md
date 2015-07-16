@@ -1,11 +1,13 @@
 Welcome to the CLIFramework wiki!
 
+## Core
+
 * [[Command Group]]
 * [[Command Autoloading]]
 * [[Command Extension]]
 * [[Completion Generator]]
-* [[Using Table Component]]
 
-Components
-------------
+### Components
+
 * [[Prompter]]
+* [[Using Table Component]]
