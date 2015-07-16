@@ -5,3 +5,7 @@ Welcome to the CLIFramework wiki!
 * [[Command Extension]]
 * [[Completion Generator]]
 * [[Using Table Component]]
+
+Components
+------------
+* [[Prompter]]
