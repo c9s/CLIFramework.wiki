@@ -3,10 +3,10 @@ Welcome to the CLIFramework wiki!
 ### Tutorial
 
 * [[Getting Started]]
+* [[Defining Argument Info]]
 
 ### Core
 
-* [[Defining Argument Info]]
 * [[Command Group]]
 * [[Command Autoloading]]
 * [[Command Extension]]
