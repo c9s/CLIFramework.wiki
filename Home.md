@@ -4,7 +4,7 @@ Welcome to the CLIFramework wiki!
 
 * [[Getting Started]]
 * [[Defining Argument Info]]
-* [[Building PHAR application]]
+* [[Building Phar Application]]
 
 ### Core
 
