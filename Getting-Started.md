@@ -1,6 +1,20 @@
 Tutorial
 --------
 
+Add cliframework to your composer.json:
+
+```json
+{
+   "require": {
+      "corneltek/cliframework": "~2.6"
+   }
+}
+```
+
+Or, you can run the command below to install the dependencies:
+
+    composer require "corneltek/cliframework:~2.6"
+
 To use CLIFramework, please define the application class first,
 
 `src/YourApp/CLIApplication.php`:
@@ -65,13 +79,20 @@ class ListCommand extends Command {
 }
 ```
 
-To start your Application:
+To start your application, create a new script file named `bin/yourapp`:
 
 ```php
-// include your PSR-0 autoloader to load classes here...
+require 'vendor/autoload.php';
 $app = new \YourApp\Application;
-$app->run( $argv );
+$app->runWithTry($argv);
 ```
+
+To test your application:
+
+    php bin/yourapp
+
+
+
 
 Defining Command Argument Info
 --------------------------------
