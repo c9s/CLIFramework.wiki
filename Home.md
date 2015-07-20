@@ -1,5 +1,9 @@
 Welcome to the CLIFramework wiki!
 
+### Tutorial
+
+* [[Getting Started]]
+
 ### Core
 
 * [[Command Group]]
