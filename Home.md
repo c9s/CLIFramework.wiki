@@ -6,6 +6,7 @@ Welcome to the CLIFramework wiki!
 
 ### Core
 
+* [[Argument Info]]
 * [[Command Group]]
 * [[Command Autoloading]]
 * [[Command Extension]]
