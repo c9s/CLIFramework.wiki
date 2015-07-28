@@ -17,13 +17,13 @@ Or, you can run the command below to install the dependencies:
 
 To use CLIFramework, please define the application class first,
 
-`src/YourApp/CLIApplication.php`:
+`src/YourApp/Console.php`:
 
 ```php
 namespace YourApp;
 use CLIFramework\Application;
 
-class CLIApplication extends Application
+class Console extends Application
 {
 
     /* init your application options here */
@@ -83,7 +83,7 @@ To start your application, create a new script file named `bin/yourapp`:
 
 ```php
 require 'vendor/autoload.php';
-$app = new \YourApp\Application;
+$app = new \YourApp\Console;
 $app->runWithTry($argv);
 ```
 
