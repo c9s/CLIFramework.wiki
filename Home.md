@@ -11,6 +11,7 @@ Welcome to the CLIFramework wiki!
 * [[Command Group]]
 * [[Command Autoloading]]
 * [[Command Extension]]
+* [[Chained Commands]]
 * [[Completion Generator]]
 
 ### Components
