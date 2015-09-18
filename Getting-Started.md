@@ -38,6 +38,7 @@ class Console extends Application
     /* register your command here */
     public function init()
     {
+        parent::init();
         $this->command( 'list', '\YourApp\Command\ListCommand' );
         $this->command( 'foo', '\YourApp\Command\FooCommand' );
         $this->command( 'bar' );    // initialize with \YourApp\Command\BarCommand
