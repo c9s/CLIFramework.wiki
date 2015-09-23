@@ -2,6 +2,7 @@
 
 ```php
 use CLIFramework\Debug\LineIndicator;
+
 $indicator = new LineIndicator;
 echo PHP_EOL, $indicator->indicateFile(__FILE__, __LINE__);
 ```
