@@ -18,3 +18,4 @@ Welcome to the CLIFramework wiki!
 
 * [[Prompter]]
 * [[Using Table Component]]
+* [[Debug Tools]]
