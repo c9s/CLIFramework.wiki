@@ -91,7 +91,8 @@ There are 3 built-in table styles which you can directly use:
 To use an existing style, you can simply do:
 
 ```php
-$table->setStyle(new TableStyle);
+use CLIFramework\Component\Table\BorderlessTableStyle;
+$table->setStyle(new BorderlessTableStyle);
 ```
 
 Adding New Rows
