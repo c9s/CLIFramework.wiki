@@ -56,6 +56,11 @@ namespace YourApp\Command;
 use CLIFramework\Command;
 class ListCommand extends Command {
 
+    public function brief()
+    {
+        return 'awesome help brief.';
+    }
+
     function init()
     {
         // register your subcommand here ..
