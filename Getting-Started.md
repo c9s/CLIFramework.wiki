@@ -6,14 +6,14 @@ Add cliframework to your composer.json:
 ```json
 {
    "require": {
-      "corneltek/cliframework": "~2.6"
+      "corneltek/cliframework": "~3.0"
    }
 }
 ```
 
 Or, you can run the command below to install the dependencies:
 
-    composer require "corneltek/cliframework:~2.6"
+    composer require "corneltek/cliframework:~3.0"
 
 To use CLIFramework, please define the application class first,
 
