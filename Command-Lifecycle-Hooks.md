@@ -6,7 +6,7 @@ Method|When
 `public function execute(): bool`|Executed only if there are no more subcommands.
 `public function finish(): void`|Executed after the subcommand or this command is run.
 
-When making use of [subcommands](./Subcommands.md), this results in a call tree that looks like this:
+When making use of [subcommands](./Subcommands), this results in a call tree that looks like this:
 ```
 command->prepare()
     subcommand1->prepare()
