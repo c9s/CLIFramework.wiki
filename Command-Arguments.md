@@ -12,4 +12,4 @@ $args->add('name')
     ->suggestions([$val1, $val2] | callable | string); //If string and starts with "zsh:", will be translated into zsh function call.
 ```
 
-You can get the arguments by simply specifying arguments in the execute method (see [Lifecycle Hooks](./Command-Lifecycle-Hooks.md)) or by using `func_get_args()` inside the execute method.
+You can get the arguments by simply specifying arguments in the execute method (see [Lifecycle Hooks](./Command-Lifecycle-Hooks)) or by using `func_get_args()` inside the execute method.
