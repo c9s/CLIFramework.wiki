@@ -1,4 +1,4 @@
-CLIFramework lets you register your commands in the `init(): void` method. However, if you have many commands, and some commands are from elsewhere, e.g. external packages. You might want to take a look at the command autoloading feature.
+CLIFramework lets you register your commands in the `init(): void` method. However, if you have many commands, and some commands are from elsewhere (e.g. external packages), you might want to take a look at the command autoloading feature.
 
 To enable autoloading, call `$this->enableCommandAutoload();` in the `init(): void` method, _before_ `parent::init()`.
 Place all top-level commands in a `Command` directory in the same folder as the Application class. Place sub-commands in a directory with the same name and in the same folder as the parent command. Also make sure that command namespaces match the folder structure.
