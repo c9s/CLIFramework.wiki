@@ -3,7 +3,7 @@ There are three methods available that commands can override, which are executed
 Method|When
 -|-
 `public function prepare(): bool`|Executed before the subcommand or this command is run. Can prevent the next command from running by returning false.
-`public function execute(): bool`|Executed only if there are no more subcommands.
+`public function execute(): bool`|Executed only if there are no more subcommands. Cannot be overridden in an application.
 `public function finish(): void`|Executed after the subcommand or this command is run.
 
 When making use of [subcommands](./Subcommands), this results in a call tree that looks like this:
