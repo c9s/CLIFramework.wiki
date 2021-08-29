@@ -10,7 +10,7 @@ In some applications, you might want to create a command-line-like interface, bu
         * Instantiate the `CLIFramework\ServiceContainer` and set the logger entry to an instance of your custom logger using `$container['logger'] = $logger`
         * Pass the created `ServiceContainer` to the application constructor.
 * There is no input stream.
-    * Do not use built-in [input methods](./Input-And-Output.md).
+    * Do not use built-in [input methods](./Input-And-Output).
     * Autocorrect will assume you want to use the suggested command instead of asking. You might not want seemingly arbitrary commands from running if you made a typo.
         * Disable autocorrect by passing the `--no-interact` option.
 * Multiple people might have access in a production environment.
