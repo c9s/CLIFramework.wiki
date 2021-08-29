@@ -1,0 +1,1 @@
+CLIFramework will automatically try to suggest other commands if a certain specified (sub)command was not found. This behaviour can be disabled by passing the `--no-interact` option to the application. This can be done automatically by modifying the `$argv` array to contain that option.
