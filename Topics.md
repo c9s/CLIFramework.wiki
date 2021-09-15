@@ -19,13 +19,19 @@ You register topics in an _application_ in the `init(): void` method.
     ]);
 ```
 Instead of providing a class you can also provide a string identifier. The conversion from id to class is illustrated as follows:
+```php
+    $this->topic('testing');
+    $this->topic('gettingStarted');
 ```
 Assuming the application is at the App\ namespace.
-
+```
 testing -> App\Topic\TestingTopic
 gettingStarted -> App\Topic\GettingStartedTopic
 ```
-Note that topic ids should be camelCase. Using 'getting-started' as id would not work, although you could still use it as key like this: `$this->topic('getting-started', 'gettingStarted')`.
+Note that topic ids should be camelCase. Using 'getting-started' as id would not work, although you could still use it as key like this:
+```php
+$this->topic('getting-started', 'gettingStarted')
+```
 
 ## View a topic
 Use the key with the help command to show the topic.
