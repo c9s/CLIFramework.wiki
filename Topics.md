@@ -2,12 +2,12 @@ Topics function as additional help pages that would otherwise be too much to all
 
 ## Creating a topic
 Create a class that extends from `CLIFramework\BaseTopic`. The following fields and methods are available to be overridden.
-Field/Method|Description
--|-
-`public string $title`|Appears under the `TOPIC` header.
-`public function getContent(): string`|Appears under the `DESCRIPTION` header.
-`public string $url`|If `getFooter()` is not overridden and an url is specified, a `"You may view this topic at $url"` footer is generated.
-`public function getFooter(): string`|Appears under the `MORE` header.
+| Field/Method | Description |
+| - | - |
+| `public string $title` | Appears under the `TOPIC` header. |
+| `public function getContent(): string` | Appears under the `DESCRIPTION` header. |
+| `public string $url` | If `getFooter()` is not overridden and an url is specified, a `"You may view this topic at $url"` footer is generated. |
+| `public function getFooter(): string` | Appears under the `MORE` header. |
 
 ## Registering a topic
 You register topics in an _application_ in the `init(): void` method.
