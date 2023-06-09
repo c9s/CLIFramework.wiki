@@ -32,7 +32,7 @@ class Console extends Application
     public function init()
     {
         parent::init(); // Standard commands
-        $this->command('now', App\Commands\NowCommand::class); // Custom commands
+        $this->command('now', Commands\NowCommand::class); // Custom commands
     }
 }
 ```
